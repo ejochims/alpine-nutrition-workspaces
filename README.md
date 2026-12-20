@@ -1,6 +1,6 @@
 # Alpine Nutrition: headless Salesforce workspaces for Claude
 
-Two single-file web apps that run as [Claude artifacts](https://claude.ai) and read and write a Salesforce Consumer Goods Cloud (TPM) org through the Salesforce connector. Salesforce stays the governed system of record. The workspace is just a surface on top of it.
+Two single-file web apps that run as [Claude artifacts](https://claude.ai) and read and write a Salesforce Consumer Goods Cloud (TPM) org through the Salesforce connector. Salesforce stays the system of record, and the pages only read and write through the connector.
 
 | Folder | Persona | What it shows |
 | --- | --- | --- |
