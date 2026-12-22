@@ -31,6 +31,7 @@ Capabilities each page declares when published:
 
    | Page | Constant | Meaning |
    | --- | --- | --- |
+   | both | `INSTANCE` | Optional HTTPS Salesforce org URL without a trailing slash. Leave blank to hide record links in demo mode. |
    | KAM | `ACCOUNT_ID` | Retail account the workspace is about |
    | KAM | `HERO_MATCH` | Name of the item featured in the hero card |
    | Brand | `NTO` | Same retail account ID |
