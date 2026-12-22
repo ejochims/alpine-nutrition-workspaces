@@ -1216,7 +1216,7 @@ window.__LOGOS__ = { light: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA7QAA
     var c = plain(r.Additional_Coments__c);
     $("drawer").innerHTML = '<button class="btn close" type="button" id="dClose">Close</button><p class="small muted" style="margin:0">' + esc(retailer(r)) + '</p><h3 id="dTitle">' + esc(it ? itemName(it) : "") + '</h3>' +
       (c ? '<blockquote>' + esc(c) + '</blockquote>' : "") + '<dl>' + rows.map(function (x) { return '<dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd>'; }).join("") + '</dl>' +
-      '<p class="small muted" style="margin:0 0 8px">Open in Salesforce</p><p style="display:flex;gap:8px;flex-wrap:wrap;margin:0">' + recLink(r.Id, r.Name, r.Name + " feedback record") + (it ? recLink(it.Id, it.Name, itemName(it) + " new item record") : "") + recLink(r.Customer__c, retailer(r), retailer(r) + " account") + '</p>';
+      (INSTANCE ? '<p class="small muted" style="margin:0 0 8px">Open in Salesforce</p><p style="display:flex;gap:8px;flex-wrap:wrap;margin:0">' + recLink(r.Id, r.Name, r.Name + " feedback record") + (it ? recLink(it.Id, it.Name, itemName(it) + " new item record") : "") + recLink(r.Customer__c, retailer(r), retailer(r) + " account") + '</p>' : '');
     $("drawer").classList.add("open"); $("drawer").setAttribute("aria-hidden", "false"); $("scrim").classList.add("open"); $("dClose").focus();
   }
   function closeDrawer() { ui.sample = null; $("drawer").classList.remove("open"); $("drawer").setAttribute("aria-hidden", "true"); $("scrim").classList.remove("open"); }
